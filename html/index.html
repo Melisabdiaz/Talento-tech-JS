@@ -9,66 +9,72 @@
     />
     <link rel="stylesheet" href="../css/style.css">
     <title>Floreria</title>
+    <link rel="icon" type="./image/png" href="../images/logo.png">
+
+
 </head>
 
 <body>
-    <header class="header">
-        <a href="./index.html">Floreria</a>
-        <p class ="header__logo"></p>
-        <img src="../images\logo.png" alt = "logo">
-        <h1> Floreria</h1>
-        <h2>Este es un subtitulo</h2>
-        <nav class="header__nav">
+    <header>
+        <div class="div-log"><a class="logo" href="./index.html">Floreria logo</a></div>
+        <nav class="header-nav">
             <ul>
-                <li>
-                    <a href=".\index.html">Inicio</a>
-                </li>
-                <li>
-                    <a href="./Pages/contacto.html">contacto</a>
-                </li>
+                <li><a href=".\index.html">Inicio</a></li>
+                <li><a href="./Pages/contacto.html">Contacto</a></li>    
             </ul>
         </nav>
     </header>
 
     <main>
         <h1 class="titulo-home">Bienvenidos</h1>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis aliquid placeat praesentium omnis obcaecati ratione voluptatibus dolor fugiat nulla et doloribus, vel culpa doloremque commodi dolore optio eaque. Reprehenderit, assumenda!</p>
+        <p class="parrafo">En nuestra florería, cada pétalo cuenta una historia y cada ramo nace con cariño. Creemos en la magia de los colores, los aromas y los pequeños detalles que transforman momentos simples en recuerdos inolvidables. Vení a descubrir un espacio donde las flores hablan el lenguaje del corazón y la naturaleza florece en cada sonrisa.</p>
+
         <section>
-            <h2>Un recorrido por nuestro espacio</h2>  
-            <div>
-                <article>
+            <h2 class="titulo-productos">Nuestros productos más populares</h2>  
+            <div class="contenedor-tarjetas">
+                <article class="card">
+                    <img 
+                    src="../images\bouquet4.jpg"
+                    alt="bouquet tiny"
+                    >
+                    <h3> Bouquet Tiny </h3>
+                    <p>Precio: $5.000</p>
+                    <button class="btn">Agregar al carrito</button>
+                </article>
+
+                <article class="card">
                     <img 
                     src="../images\bouquet1.jpg"
                     alt="bouquet simple"
                     >
                     <h3> Bouquet Simple </h3>
                     <p>Precio: $10.000</p>
-                    <button>Agregar al carrito</button>
+                    <button class="btn">Agregar al carrito</button>
                 </article>
 
-                <article>
+                <article class="card">
                     <img 
                     src="../images/bouquet2.jpg"
                     alt="bouquet primaveral"
                     >
                     <h3> Bouquet primaveral </h3>
                     <p>Precio: $15.000</p>
-                    <button>Agregar al carrito</button>
+                    <button class="btn">Agregar al carrito</button>
                 </article>
 
-                <article>
+                <article class="card">
                     <img 
-                    src="../images\bouquet2.jpg"
+                    src="../images\bouquet3.jpg"
                     alt="bouquet completo"
                     >
                     <h3> Bouquet completo</h3>
                     <p>Precio: $20.000</p>
-                    <button>Agregar al carrito</button>
+                    <button class="btn">Agregar al carrito</button>
                 </article>
             </div>          
             <video controls poster="../videos/preview.jpg">
             <source src="../videos/video.mp4" type="video/mp4">
-</video>
+            </video>
 
         </section>
     </main>
