@@ -13,11 +13,20 @@
 
 <body>
     <header>
-        <div class="div-log"><a class="logo" href="../index.html">Floreria logo</a></div>
+        <div class="div-log">
+            <a class="logo" href="./index.html">
+                <img src="../img/logo-svg.png" alt="Floreria logo">
+            </a>
+        </div>
         <nav class="header-nav">
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
                 <li><a href="./contacto.html">Contacto</a></li>    
+                <li>
+                    <a href="./carrito.html" class="carrito-icono">
+                        🛒 <span id="contador-carrito">0</span>
+                    </a>
+                </li>   
             </ul>
         </nav>
     </header>
@@ -56,13 +65,7 @@
 
     <footer class="footer">
         <p>Sitio realizado por Meli</p>
-        <nav>
-            <ul>
-                <li>Instagram</li>
-                <li>Tiktok</li>
-                <li>X</li>
-            </ul>
-        </nav>
     </footer>
+    <script src="../js/contacto.js" type="module"></script>
 </body>
 </html>

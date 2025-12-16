@@ -1,0 +1,6 @@
+[
+    {"id": "1", "nombre": "Ramo Estrella", "precio": 2000, "img": "img/bouquet1.jpg"},
+    {"id": "2", "nombre": "Ramo Feliz", "precio": 3000, "img": "img/bouquet2.jpg"},
+    {"id": "3", "nombre": "Ramo Miscelaneo", "precio": 1000, "img": "img/bouquet3.jpg"},
+    {"id": "4", "nombre": "Ramo Naturaleza", "precio": 7000, "img": "img/bouquet4.jpg"}
+]

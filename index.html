@@ -16,78 +16,39 @@
 
 <body>
     <header>
-        <div class="div-log"><a class="logo" href="./index.html">Floreria logo</a></div>
+        <div class="div-log">
+            <a class="logo" href="./index.html">
+                <img src="./img/logo-svg.png" alt="Floreria logo">
+            </a>
+        </div>
         <nav class="header-nav">
             <ul>
                 <li><a href=".\index.html">Inicio</a></li>
-                <li><a href="./html/contacto.html">Contacto</a></li>    
+                <li><a href="./html/contacto.html">Contacto</a></li> 
+                <li> 
+                    <a href="./html/carrito.html" class="carrito-icono">
+                        🛒 <span id="contador-carrito">0</span>
+                    </a>
+                </li>   
             </ul>
         </nav>
     </header>
-
+    
     <main>
         <h1 class="titulo-home">Bienvenidos</h1>
         <p class="parrafo">En nuestra florería, cada pétalo cuenta una historia y cada ramo nace con cariño. Creemos en la magia de los colores, los aromas y los pequeños detalles que transforman momentos simples en recuerdos inolvidables. Vení a descubrir un espacio donde las flores hablan el lenguaje del corazón y la naturaleza florece en cada sonrisa.</p>
 
         <section>
             <h2 class="titulo-productos">Nuestros productos más populares</h2>  
-            <div class="contenedor-tarjetas">
-                <article class="card">
-                    <img 
-                    src="./img\bouquet4.jpg"
-                    alt="bouquet tiny"
-                    >
-                    <h3> Bouquet Tiny </h3>
-                    <p>Precio: $5.000</p>
-                    <button class="btn">Agregar al carrito</button>
-                </article>
-
-                <article class="card">
-                    <img 
-                    src="./img\bouquet1.jpg"
-                    alt="bouquet simple"
-                    >
-                    <h3> Bouquet Simple </h3>
-                    <p>Precio: $10.000</p>
-                    <button class="btn">Agregar al carrito</button>
-                </article>
-
-                <article class="card">
-                    <img 
-                    src="./img/bouquet2.jpg"
-                    alt="bouquet primaveral"
-                    >
-                    <h3> Bouquet primaveral </h3>
-                    <p>Precio: $15.000</p>
-                    <button class="btn">Agregar al carrito</button>
-                </article>
-
-                <article class="card">
-                    <img 
-                    src="./img\bouquet3.jpg"
-                    alt="bouquet completo"
-                    >
-                    <h3> Bouquet completo</h3>
-                    <p>Precio: $20.000</p>
-                    <button class="btn">Agregar al carrito</button>
-                </article>
-            </div>          
-            <video controls poster="./videos/preview.jpg">
-            <source src="../videos/video.mp4" type="video/mp4">
-            </video>
-
+            <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+        
+            </div>       
         </section>
     </main>
 
     <footer class="footer">
         <p>Sitio realizado por Meli</p>
-        <nav>
-            <ul>
-                <li>Instagram</li>
-                <li>Tiktok</li>
-                <li>X</li>
-            </ul>
-        </nav>
     </footer>
+    <script src="./js/index.js" type="module"></script>
 </body>
 </html>
